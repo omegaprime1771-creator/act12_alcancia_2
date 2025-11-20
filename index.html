@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Michroma&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Alcancia digital</h1>
+        <p>Ingresa una cantidad de dinero ahorrado.</p>
+    </header>
+    <main class="container">
+        <section class="formulario">
+            <form id="forma">
+                <label for="cantidad">Ingresar dinero: </label>
+                <p>Monedas validas: $1, $2, $5 y $10</p>
+                <p>Billetes validos: $20, $50, $100, $200 y $500</p>
+                <input type="number" id="cantidad" placeholder="Ej: 5">
+                <input type="submit" value="Meter">
+                <br>
+                <label for="quitar">Retirar dinero:</label>
+                <input type="number" step="any" id="quitar" placeholder="Ej: 100.50">
+                <input type="submit" value="Retirar">
+            </form>
+        </section>
+        <section class="resultado">
+            <h2>Ahorro</h2>
+            <p id="resumen"></p>
+        </section>
+    </main>
+    <footer>
+        <p>Gael Alejandro Garcia Morales</p>
+        <p>24001941</p>
+        <p>LEVN401</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
